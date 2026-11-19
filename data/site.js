@@ -14,7 +14,7 @@ window.SITE = {
   updated: '2026-11',
   // companies, newest first (shown in place of metrics)
   metrics: [
-    { v: 'PayPal', l: '2025 — 2026' },
+    { v: 'PayPal', l: 'Jan 2025 — Sept 2026' },
     { v: 'Ford', l: 'Feb 2019 — Dec 2024' },
     { v: 'Infosys', l: 'Aug 2018 — Jan 2019' }
   ],
